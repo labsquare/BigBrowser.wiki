@@ -2,7 +2,7 @@ List and documentation link about format sequence :
 
 * fasta [related issue](https://github.com/BIG-Tools/BigBrowser/issues/1) [wikipedia page](https://en.wikipedia.org/wiki/FASTA_format)
 * fastq [wikipedia page](https://en.wikipedia.org/wiki/FASTQ_format)
-* Genbank
+* Genbank [bio perl format definition](http://www.bioperl.org/wiki/GenBank_sequence_format)
 
 List and documentation link about annotation format :
 
