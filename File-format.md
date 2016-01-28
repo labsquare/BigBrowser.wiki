@@ -10,7 +10,7 @@
 
 # Alignement format
 
-* CLUSTAL 
+* CLUSTAL [mit definition of format](http://web.mit.edu/meme_v4.9.0/doc/clustalw-format.html)
 * GCG 
 * PHYLIP 
 * NBRF-PIR
