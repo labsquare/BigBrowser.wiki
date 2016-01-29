@@ -37,15 +37,17 @@ Sacha: We cannot use the prefix Q. It's dedicated for Qt class.
 
 ### class Sequence
 * Attributes
-1. Identifier
-2. Sequence
-3. Size
+    * Identifier
+    * Sequence
+    * Size
 * Methods
-1. ReverseComplement
-2. ConvertToRna / ConvertToDna ?
+    * ReverseComplement
+    * ConvertToRna / ConvertToDna ?
 
 ### class Reader or Parser 
 BedParser, FastaParser, GFFParser ... A voir comment structurer tout ca 
+Romain: j'avais commencé à écrire des fonctions à partir des templates qui peuvent tout ouvrir, c'est une bonne idée?
+Genre une fonction générale openInputFile qui détecte l'extension et appelle la fonction adaptée openFastaFile, openBedFile....
 
 ## List of litle task
 
