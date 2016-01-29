@@ -50,6 +50,7 @@ BedParser, FastaParser, GFFParser ... A voir comment structurer tout ca
 Romain: j'avais commencé à écrire des fonctions à partir des templates qui peuvent tout ouvrir, c'est une bonne idée?
 Genre une fonction générale openInputFile qui détecte l'extension et appelle la fonction adaptée openFastaFile, openBedFile....
 
+Natir : I think a UML graph with graphviz is better than a wiki page for describe class
 
 ## List of big task
 * coggle to UML
