@@ -21,7 +21,11 @@ Romain : Is it good to have objects to store the data? Example : QGenome to stor
 
 Natir : Maybe we can create a inheritance graph with graphviz (flat text and human readeable format) for structure and follow evolution of project
 
-Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a namespace instead. cgb ( Cute genome browser) is a small namespace compared to bigBrother. For exemple : cgb::Genom , cgb::Sequence etc... 
+Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a namespace instead. cgb ( Cute genome browser) is a small namespace compared to bigBrother. For exemple : 
+
+*cgb::Genom
+*cgb::Sequence 
+ 
 For now, I have in my mind 2 object : cgb::Location (chr, start, end)  and cgb:Sequence("ACTGTGCC"). 
 
 ## List of litle task
