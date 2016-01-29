@@ -1,4 +1,4 @@
-Here are suggestion of release name. I propose to use famous biologist name in genetics ! 
+Here is a list of suggestions of release names. I suggest we use a famous geneticist's name ! 
 
 * Darwin 
 * Mendel 
