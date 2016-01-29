@@ -21,11 +21,11 @@ Romain : Is it good to have objects to store the data? Example : QGenome to stor
 
 Natir : Maybe we can create a inheritance graph with graphviz (flat text and human readeable format) for structure and follow evolution of project
 
-Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a namespace instead. cgb ( Cute genome browser) is a small namespace compared to bigBrother. For exemple : 
+Sacha: We cannot use the prefix Q. It's dedicated for Qt class.
 
-* cgb::Genom    # Load a genom fie
-* cgb::Sequence # Load a Sequence  (fasta, fastq)
-* cgb::Location # Load a location (bed,gff, vcf)
+* big::brother::Genom    # Load a genom fie
+* big::brother::Sequence # Load a Sequence  (fasta, fastq)
+* big::brother::Location # Load a location (bed,gff, vcf)
 
 ### class Location 
 * chromosom
