@@ -40,8 +40,8 @@ Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a
 * size
 * reverse  
 
-### class Reader 
-BedReader, FastaReader, GFFReader ... A voir comment structurer tout ca 
+### class Reader or Parser 
+BedParser, FastaParser, GFFParser ... A voir comment structurer tout ca 
 
 ## List of litle task
 
