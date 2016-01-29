@@ -20,4 +20,4 @@
 * NEXUS
 * GDE OUTPUT CASE
 
-[List of file format use in biologie](https://en.wikipedia.org/wiki/List_of_file_formats#Biology)
+[List of file formats used in biology](https://en.wikipedia.org/wiki/List_of_file_formats#Biology)
