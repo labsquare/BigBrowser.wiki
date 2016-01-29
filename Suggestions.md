@@ -23,9 +23,9 @@ Natir : Maybe we can create a inheritance graph with graphviz (flat text and hum
 
 Sacha: We cannot use the prefix Q. It's dedicated for Qt class.
 
-* big::brother::Genom    # Load a genom fie
-* big::brother::Sequence # Load a Sequence  (fasta, fastq)
-* big::brother::Location # Load a location (bed,gff, vcf)
+* big::browser::Genom    # Load a genom fie
+* big::browser::Sequence # Load a Sequence  (fasta, fastq)
+* big::browser::Location # Load a location (bed,gff, vcf)
 
 ### class Location 
 * chromosom
@@ -49,6 +49,10 @@ BedParser, FastaParser, GFFParser ... A voir comment structurer tout ca
 
 Romain: j'avais commencé à écrire des fonctions à partir des templates qui peuvent tout ouvrir, c'est une bonne idée?
 Genre une fonction générale openInputFile qui détecte l'extension et appelle la fonction adaptée openFastaFile, openBedFile....
+
+
+## List of big task
+* coggle to UML
 
 ## List of litle task
 
