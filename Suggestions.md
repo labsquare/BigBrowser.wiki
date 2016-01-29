@@ -36,9 +36,13 @@ Sacha: We cannot use the prefix Q. It's dedicated for Qt class.
 * data 
 
 ### class Sequence
-* text
-* size
-* reverse  
+* Attributes
+1. Identifier
+2. Sequence
+3. Size
+* Methods
+1. ReverseComplement
+2. ConvertToRna / ConvertToDna ?
 
 ### class Reader or Parser 
 BedParser, FastaParser, GFFParser ... A voir comment structurer tout ca 
