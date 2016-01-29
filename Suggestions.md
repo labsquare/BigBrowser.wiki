@@ -53,6 +53,9 @@ Genre une fonction générale openInputFile qui détecte l'extension et appelle 
 
 ## List of big task
 * coggle to UML
+* define Qt part from c++ part
+  * dont forget: look for performance and cleaness
+
 
 ## List of litle task
 
