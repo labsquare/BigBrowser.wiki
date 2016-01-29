@@ -7,6 +7,8 @@
 # Annotation format
 
 * GTF [related issue](https://github.com/BIG-Tools/BigBrowser/issues/2)
+* BED 
+* VCF
 
 # Alignement format
 
