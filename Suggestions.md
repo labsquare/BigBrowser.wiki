@@ -28,17 +28,17 @@ Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a
 * cgb::Location # Load a location (bed,gff, vcf)
 
 ### class Location 
-chromosom
-start
-end 
-size
-fields 
-data 
+* chromosom
+* start
+* end 
+* size
+* fields 
+* data 
 
 ### class Sequence
-text
-size
-reverse  
+* text
+* size
+* reverse  
 
 ### class Reader 
 BedReader, FastaReader, GFFReader ... A voir comment structurer tout ca 
