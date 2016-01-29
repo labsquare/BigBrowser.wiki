@@ -1,4 +1,4 @@
-Wiki in French or English?
+Wiki in English first then in French
 
 A couple suggestions/ideas I'm throwing there...
 
