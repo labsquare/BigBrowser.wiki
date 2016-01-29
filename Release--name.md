@@ -7,3 +7,5 @@ Here are suggestion of release name. I propose to use famous biologist name in g
 * Dawkins 
 * Ridley 
 * Jay-Gould 
+* Henikoff
+* Cantor
