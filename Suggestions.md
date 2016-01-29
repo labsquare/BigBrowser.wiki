@@ -26,8 +26,22 @@ Sacha: We cannot use the prefix Q. It's dedicated for Qt class. We have to use a
 * cgb::Genom    # Load a genom fie
 * cgb::Sequence # Load a Sequence  (fasta, fastq)
 * cgb::Location # Load a location (bed,gff, vcf)
- 
 
+### class Location 
+chromosom
+start
+end 
+size
+fields 
+data 
+
+### class Sequence
+text
+size
+reverse  
+
+### class Reader 
+BedReader, FastaReader, GFFReader ... A voir comment structurer tout ca 
 
 ## List of litle task
 
