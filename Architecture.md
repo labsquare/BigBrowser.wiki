@@ -1,3 +1,7 @@
-The organisation diagram can be found here:
-
+# MindMap 
 [Coggle link](https://coggle.it/diagram/VqtBGnRrE7gJDjbA)
+
+# Uml diagram 
+
+
+# Concept
