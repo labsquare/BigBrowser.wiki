@@ -1,1 +1,1 @@
-Natir : I think all information (sequence, annotation, score, …) is in a dockable widget, user can easly, add, remove and change position of this information
+Natir : I think all informations (sequence, annotation, score, …) should be in a dockable widget, so users would easily add, remove and change position of this informations.
