@@ -5,7 +5,7 @@
 
 TO DO 
 
-![Basic sequence class](http://ggraph.pierre.marijon.fr/?digraph{
+![Basic sequence class](http://ggraph.pierre.marijon.fr/dot/png/digraph{
     fontname = "Bitstream Vera Sans";
     fontsize = 8;
     node [fontname = "Bitstream Vera Sans";fontsize = 8;shape = "record";];
