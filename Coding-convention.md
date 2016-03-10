@@ -1,8 +1,8 @@
 BigBrowser is an application made with the Qt framework. Qt provides differents libraries for different task like Graphics User Interface or Network Management. We are trying to keep the same ease to use, so please respect the coding convention.  
 
 ## Coding Style 
-We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/Qt_Coding_Style) and [Qt coding convention](https://wiki.qt.io/Coding_Conventions) 
-For instance, here is a simple class using Qt convention. 
+We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/Qt_Coding_Style) and [Qt coding convention](https://wiki.qt.io/Coding_Conventions).     
+For instance, here is a simple class 
 
 
     class Vehicule 
