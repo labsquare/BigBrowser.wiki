@@ -15,12 +15,14 @@ For instance, here is a simple class using Qt convention.
     }
 
 ## Qt vs STL 
-In most of the case, you don't need to use STL or Boost feature. Qt provides many class from QtCore library. Try to use them in the most of the case. 
-If you need to import full C++ code, please considere them as a library, and put them in the right directory. 
-
+In most of the case, you don't need to use STL or Boost feature. Qt provides many class from QtCore library. Try to use them in the most of the case.
+If you need to import C or C++ source file which are not Qt based, please add them into the library folder, and ask other to test them on differents platforms. 
 
 ## C++ 11 
 In Theory, Big Browser supports C++ 11. Because we are developping for many platform and compiler, please use them in parsimony and keep your code dry. 
+
+## Adding libraries
+Due to compile error in the past on Windows, we want you to ask other developers to test your code on different platform before merging to master branch. If you add libraries , C or C++/STL source file, please let us know. 
 
 ## Comment 
 We are using doxygen to document our code. Please follow the guideline from [Doxygen](https://en.wikipedia.org/wiki/Doxygen)
