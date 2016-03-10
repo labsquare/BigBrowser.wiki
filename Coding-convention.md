@@ -10,9 +10,11 @@ For instance, here is a simple class using Qt convention.
     public : 
       Vehicule();
       int setColor(const QColor& color);
-      const QColor& color() const; // Not getColor
+     // Not getColor
+      const QColor& color() const;
     private:
-      QColor mColor; // start with "m" to mark the membership
+      // start with "m" to mark the membership
+      QColor mColor; 
     }
 
     const QColor& Vehicule::color() const 
