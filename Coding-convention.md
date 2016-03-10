@@ -23,7 +23,7 @@ For instance, here is a simple class using Qt convention.
 
 ## Qt vs STL 
 In most of the case, you don't need to use STL or Boost feature. Qt provides many class from QtCore library, ensuring your code compile everywhere. Try to use them in the most of the case.
-If you need to import C or C++ source file which are not Qt based, please add them into the library folder, and ask other to test them on differents platforms. 
+If you need to import C or C++ source file which are not Qt based, please add them into the library folder, and ask developers to make your libary works on others platforms
 
 ## C++ 11 
 In Theory, Big Browser supports C++ 11. Because we are developping for many platform and compiler, please use them in parsimony and keep your code dry.    
