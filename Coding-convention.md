@@ -2,10 +2,13 @@ BigBrowser is an application made with the Qt framework. Qt provides differents 
 
 ## Coding Style 
 We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/Qt_Coding_Style) and [Qt coding convention](https://wiki.qt.io/Coding_Conventions).  
-We use CamelCase for class  and Enumeration. Methode and function do not start by upper case.   
-For instance, here is a simple class 
 
+* CamelCase for class  and Enumeration. eg: MyClass
+* Lower case for method and function . eg: maFonction
+* Use setValue() and value() as method name for accessor setter and getter
+* boolean methods name must start with "is" or "has" if it makes sens. eg: isValid(), hasValue(v), contains()
 
+### Exemple class
     class Vehicule 
     {
     public : 
