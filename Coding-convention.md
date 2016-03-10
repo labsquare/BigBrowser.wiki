@@ -9,6 +9,7 @@ We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/
 * boolean methods name must start with "is" or "has" if it makes sens. eg: isValid(), hasValue(v), contains()
 
 ### Exemple class
+    [*.h]
     class Vehicule 
     {
     public : 
@@ -18,7 +19,7 @@ We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/
     private:
       QColor mColor; 
     }
-
+    [*.cpp]
     const QColor& Vehicule::color() const 
     {
     return mColor; // Not this->mColor
