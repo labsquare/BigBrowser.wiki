@@ -27,7 +27,7 @@ We recommend you to follow same rules than [Qt coding style](https://wiki.qt.io/
 
 
 ## Qt vs STL 
-In most of the case, you don't need to use STL or Boost feature. Qt provides many class from QtCore library, ensuring your code compile everywhere. Try to use them in the most of the case.
+In most of the case, you don't need to use STL or Boost feature. If you want to add dependancy for solving problems please, check if QtCore doesn't solve it for you. 
 If you need to import C or C++ source file which are not Qt based, please add them into the library folder, and ask developers to make your libary works on others platforms
 
 ## C++ 11 
