@@ -34,6 +34,13 @@ If you need to import C or C++ source file which are not Qt based, please add th
 In Theory, Big Browser supports C++ 11. Because we are developping for many platform and compiler, please use them in parsimony and keep your code dry.    
 Secondly, to make your code readable, use C ++11 feature only if necessary. For instance, do no use "auto" everywhere. Keep your variable typing. 
 
+## Branch management
+
+Don't work on master, code in master branch need to compile and run on some plateform.
+You can commit your work on devel branch.
+
+For each version we have branch with name like vX.Y.Z.
+
 ## Adding libraries
 Due to compile error in the past on Windows, we want you to ask other developers to test your code on different platform before merging to master branch. If you add libraries , C or C++/STL source file, please let us know. 
 
