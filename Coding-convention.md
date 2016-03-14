@@ -36,9 +36,8 @@ Secondly, to make your code readable, use C ++11 feature only if necessary. For 
 
 ## Branch management
 
-Don't work on master, code in master branch need to compile and run on some plateform.
-You can commit your work on devel branch.
-
+Please do not commit on master branch. This one should compile everywhere. Please use devel branch instead.
+When we are sure about the code, we will merge to the master.
 For each version we have branch with name like vX.Y.Z.
 
 ## Adding libraries
