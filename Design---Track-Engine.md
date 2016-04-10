@@ -1,1 +1,1 @@
-![](BigBrowser/doc/wiki/design/TrackEngine-Drawing-Schema.jpg)
+![](https://raw.githubusercontent.com/BIG-Tools/BigBrowser/master/doc/wiki/design/TrackEngine-Drawing-Schema.jpg)
