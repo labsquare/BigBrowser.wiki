@@ -1,0 +1,1 @@
+![](BigBrowser/doc/wiki/design/TrackEngine-Drawing-Schema.jpg)
