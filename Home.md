@@ -12,5 +12,5 @@ You can see [beginner task list](https://github.com/BIG-Tools/BigBrowser/labels/
 
 * [Specification](https://github.com/BIG-Tools/BigBrowser/wiki/Specification)
 * [Design](https://github.com/BIG-Tools/BigBrowser/wiki/Design)
-  * [Core](https://github.com/BIG-Tools/BigBrowser/wiki/Design/Core)
-  * [Track Engine](https://github.com/BIG-Tools/BigBrowser/wiki/Design/TrackEngine)
+  * [Core](https://github.com/BIG-Tools/BigBrowser/wiki/DesignCore)
+  * [Track Engine](https://github.com/BIG-Tools/BigBrowser/wiki/DesignTrackEngine)
